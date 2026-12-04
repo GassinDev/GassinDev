@@ -18,11 +18,7 @@
 
 ## 🚀 Sobre mí
 
-- 💻 Creo aplicaciones web completas, desde la interfaz hasta el backend
-- 🎨 Me gusta cuidar el diseño: cada proyecto tiene que funcionar bien **y** verse bien
-- 🌱 Ahora mismo estoy aprendiendo **TU_TECNOLOGÍA**
 - 🤝 Abierto a colaborar en proyectos y a nuevas oportunidades
-- 📫 Puedes contactarme a través de mi [portfolio](TU_URL_PORTFOLIO)
 
 ---
 
@@ -51,20 +47,6 @@
 | Proyecto | Descripción | Tecnologías |
 |----------|-------------|-------------|
 
----
-
-## 📊 Estadísticas
-
-<div align="center">
-
-<img height="170" src="https://github-readme-stats.vercel.app/api?username=GassinDev&show_icons=true&theme=tokyonight&hide_border=true&count_private=true" />
-<img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=GassinDev&layout=compact&theme=tokyonight&hide_border=true" />
-
-<img src="https://streak-stats.demolab.com?user=GassinDev&theme=tokyonight&hide_border=true" />
-
-</div>
-
----
 
 <div align="center">
 
